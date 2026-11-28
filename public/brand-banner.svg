@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 180 48">
+  <g transform="translate(2 2) scale(.6875)">
+    <circle cx="32" cy="32" r="29" fill="#151127"/>
+    <path d="M32 32V4a28 28 0 0 1 19.8 8.2z" fill="#bd31e8"/>
+    <path d="M32 32 51.8 12.2A28 28 0 0 1 60 32z" fill="#ed168f"/>
+    <path d="M32 32h28a28 28 0 0 1-8.2 19.8z" fill="#bd83ff"/>
+    <path d="m32 32 19.8 19.8A28 28 0 0 1 32 60z" fill="#ffae33"/>
+    <path d="M32 32v28a28 28 0 0 1-19.8-8.2z" fill="#ffc72f"/>
+    <path d="M32 32 12.2 51.8A28 28 0 0 1 4 32z" fill="#ff843b"/>
+    <path d="M32 32H4a28 28 0 0 1 8.2-19.8z" fill="#ff5c55"/>
+    <path d="m32 32-19.8-19.8A28 28 0 0 1 32 4z" fill="#791aff"/>
+    <circle cx="32" cy="32" r="14" fill="#4a09aa"/>
+    <path d="m35 10-14 24h9l-3 20 17-28h-10z" fill="#ffd43b"/>
+    <circle cx="32" cy="32" r="29" fill="none" stroke="#f59e42" stroke-width="2"/>
+  </g>
+  <text x="48" y="33" font-family="Open Sans, Arial, sans-serif" font-size="27" font-weight="700" letter-spacing="-.8"><tspan fill="#1e293b">win</tspan><tspan fill="#047857">str</tspan></text>
+</svg>
